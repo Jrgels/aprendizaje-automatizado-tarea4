@@ -1,0 +1,5 @@
+configuration,representation,model,accuracy
+Config. 1,BoW + TF-IDF,Random Forest,0.4224455611390285
+Config. 1,BoW + TF-IDF,SVM RBF,0.5966499162479062
+Config. 3,BoW + TF-IDF + SVD 500,Random Forest — BoW reducido SVD 500,0.3865996649916248
+Config. 3,BoW + TF-IDF + SVD 500,SVM RBF — BoW reducido SVD 500,0.4897822445561139

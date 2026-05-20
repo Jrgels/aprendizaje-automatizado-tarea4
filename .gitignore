@@ -1,0 +1,50 @@
+cat > .gitignore <<'EOF'
+# =========================
+# Dataset
+# =========================
+data/
+
+# =========================
+# Archivos generados pesados
+# =========================
+outputs/cache/
+outputs/models/
+
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+
+# =========================
+# Entornos
+# =========================
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-meta/
+
+# =========================
+# Sistema
+# =========================
+.DS_Store
+**/.DS_Store
+
+# =========================
+# VSCode
+# =========================
+.vscode/
+EOF
